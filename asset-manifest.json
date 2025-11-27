@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gasofast-app/static/css/main.f0abd08d.css",
+    "main.js": "/gasofast-app/static/js/main.3c4eff20.js",
+    "static/js/453.eab767ca.chunk.js": "/gasofast-app/static/js/453.eab767ca.chunk.js",
+    "index.html": "/gasofast-app/index.html",
+    "main.f0abd08d.css.map": "/gasofast-app/static/css/main.f0abd08d.css.map",
+    "main.3c4eff20.js.map": "/gasofast-app/static/js/main.3c4eff20.js.map",
+    "453.eab767ca.chunk.js.map": "/gasofast-app/static/js/453.eab767ca.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f0abd08d.css",
+    "static/js/main.3c4eff20.js"
+  ]
+}
